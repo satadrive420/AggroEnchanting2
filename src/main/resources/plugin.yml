@@ -1,0 +1,14 @@
+name: AggroEnchanting2
+version: '1.0-SNAPSHOT'
+main: net.aggroculture.aggroEnchanting2.AggroEnchanting2
+api-version: '1.21'
+depend: [packetevents]
+
+commands:
+  aggroenchanting2:
+    description: Reloads the AggroEnchanting2 configuration.
+    usage: /aggroenchanting2 reload
+    aliases: [ae2]
+    permission: aggroenchanting2.reload
+    permission-message: You don't have permission to use this command.
+

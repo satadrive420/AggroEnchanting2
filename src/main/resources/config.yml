@@ -1,0 +1,12 @@
+# AggroEnchanting2 Configuration
+
+# Set to true to log enchantment offer costs and charge details to the console.
+# Useful for debugging; disable in production.
+debug-logging: false
+
+# Set to true to hide the enchantment name and level hints in the enchanting table UI.
+hide-enchant-preview: true
+
+# Set to true to eliminate the lapis lazuli requirement from the enchanting table.
+# Lapis will be injected and restored automatically — players never need to supply it.
+free-lapis: true
